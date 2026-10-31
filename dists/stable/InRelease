@@ -1,0 +1,21 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Stats Magic
+Label: Stats Magic
+Suite: stable
+Codename: stable
+Date: Sat, 31 Oct 2026 19:23:16 GMT
+Architectures: amd64
+Components: main
+Description: Stats Magic Host and SM2
+SHA256:
+ 1033fd25731f376c9f63d2c36724a70ed331fae798f31048ba627ec50d0cb7e8 685 main/binary-amd64/Packages
+ 2a81a17c7e51672ada6d8268bb17f0cb1681d5df4eba16485d2b1d4f3ceffbf6 455 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQze3Ykf6bkRAgo82/XSKchwRZ1igUCauZAJAAKCRDXSKchwRZ1
+iqeCAP9rON53Ol4yV65rrIpfNDSY3R3XFBVN2KAfEhfvbUYWrAEAqYQ6RmSk4pC+
+g9Kf0il48Yyp0FpiKe6sFUUI7UvcHQE=
+=j/ym
+-----END PGP SIGNATURE-----
