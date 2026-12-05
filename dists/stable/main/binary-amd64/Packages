@@ -1,4 +1,22 @@
 Package: statsmagic
+Version: 1.14.47
+Architecture: amd64
+Maintainer: Stats Magic <https://stats.amaras-lab.com>
+Depends: systemd, lib32gcc-s1, passwd, libicu78 | libicu76 | libicu74 | libicu72 | libicu70 | libicu67 | libicu66 | libicu-dev
+Installed-Size: 71908
+Section: games
+Priority: optional
+Homepage: https://stats.amaras-lab.com
+Description: Stats Magic Host and SM² for CS2 dedicated servers
+ Runs the Stats Magic host as the statsmagic systemd service and adds the
+ sm2 command, a terminal app to manage this computer's CS2 servers.
+ Pair with the website: sudo sm2-setup pair
+Filename: pool/main/s/statsmagic/statsmagic_1.14.47_amd64.deb
+Size: 18406028
+MD5sum: e5bb068bb7b3d5f822b8f8288f80d23e
+SHA256: 74534e745c11b703bd244c8b761cb7bb06f07cb30337d3a09f040861f28d5e6c
+
+Package: statsmagic
 Version: 1.14.43
 Architecture: amd64
 Maintainer: Stats Magic <https://stats.amaras-lab.com>
@@ -33,21 +51,3 @@ Filename: pool/main/s/statsmagic/statsmagic_1.14.41_amd64.deb
 Size: 18380364
 MD5sum: 506263113f5528b0845eccfc07f3df7e
 SHA256: 1dc6df417463c7a3115c28cc49b4d2adc7de6ff832109f66b2caf2f177d1506b
-
-Package: statsmagic
-Version: 1.14.23
-Architecture: amd64
-Maintainer: Stats Magic <https://stats.amaras-lab.com>
-Depends: systemd, lib32gcc-s1, passwd
-Installed-Size: 68800
-Section: games
-Priority: optional
-Homepage: https://stats.amaras-lab.com
-Description: Stats Magic Host and SM² for CS2 dedicated servers
- Runs the Stats Magic host as the statsmagic systemd service and adds the
- sm2 command, a terminal app to manage this computer's CS2 servers.
- Pair with the website: sudo sm2-setup pair
-Filename: pool/main/s/statsmagic/statsmagic_1.14.23_amd64.deb
-Size: 17208844
-MD5sum: ffcddfdfbf622d078f4a7e6008242ee9
-SHA256: c11dead80c78e9cea1908aa0a6c3b7b9fb00c541af16d420b4771073bc638258
