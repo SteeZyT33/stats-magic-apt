@@ -5,17 +5,17 @@ Origin: Stats Magic
 Label: Stats Magic
 Suite: stable
 Codename: stable
-Date: Fri, 04 Dec 2026 20:46:41 GMT
+Date: Sat, 05 Dec 2026 02:53:02 GMT
 Architectures: amd64
 Components: main
 Description: Stats Magic Host and SM2
 SHA256:
- f11468844adaca0d2a8b18b4493720a30d2efe30ed680df7094fbd0379861268 2063 main/binary-amd64/Packages
- 7954f3c8c72be80a9fbd5155baf93d4995431025b06d32d529a2ff74c050eccb 645 main/binary-amd64/Packages.gz
+ 1a50c9ffe6b61bcb222849a330fcb91b81ebedb034863a79a8c61681d1488457 2063 main/binary-amd64/Packages
+ 94495b3c4c2f8a446228bb84577ebc6c535cb50a3ff3637736b1f00fb5d05eeb 643 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQze3Ykf6bkRAgo82/XSKchwRZ1igUCaxMmsQAKCRDXSKchwRZ1
-imJuAQCSLV9ulxGpVBac0IHd/nbFqynsH5+B/y9NCYVhYrZmmgD7BKzPHJ3TVHUZ
-n6mCILZ8Q2fubQNk3TtnYoe//WL3cwM=
-=A/3/
+iHUEARYKAB0WIQQze3Ykf6bkRAgo82/XSKchwRZ1igUCaxN8jgAKCRDXSKchwRZ1
+iiPVAQDc3K6/WDXgumuWiU2aY38Ek/GCEP6BThVBHlJagEOxEwEA2CtiBUXmOnxT
+f3DbTWw8cEs8cdLir211hFzbS9uwNAY=
+=AAdr
 -----END PGP SIGNATURE-----
