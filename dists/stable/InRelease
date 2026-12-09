@@ -5,17 +5,17 @@ Origin: Stats Magic
 Label: Stats Magic
 Suite: stable
 Codename: stable
-Date: Wed, 09 Dec 2026 17:10:22 GMT
+Date: Wed, 09 Dec 2026 19:20:24 GMT
 Architectures: amd64
 Components: main
 Description: Stats Magic Host and SM2
 SHA256:
- ac19be5da88f4551156da4385d00d236789e1b953d54f4a20ecc65caca36b09b 2330 main/binary-amd64/Packages
- 82f25228fa628c412dbe80a52bdd087f64aef9cc339ad4bc5c5555518f090cb4 666 main/binary-amd64/Packages.gz
+ 828e97aa3ed3c31779506ccaba463bd93a0849be3080296bd1001535d649fcc9 2330 main/binary-amd64/Packages
+ 51dc5b0779d252ed259712331f54b7a420db21d83d08e70dedfd1d1185b3e7a4 669 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQze3Ykf6bkRAgo82/XSKchwRZ1igUCaxmLfgAKCRDXSKchwRZ1
-ijCKAP4uDxkjJ/Z8JUHSK+VrE6CJobMsmMYlsORV1NmSjgwAywEAlpd7AaJPw6Ou
-w3ED4fwgPvkDrNd70fmaUp+Vf5/tdAw=
-=L+rw
+iHUEARYKAB0WIQQze3Ykf6bkRAgo82/XSKchwRZ1igUCaxmp+AAKCRDXSKchwRZ1
+itP5AP4qO/o6T4IQUsPB7/jypYM01s/7IEUnWz5j4P+XFAXFqAEAvbB8ueOfJXgC
+xKbZkE37lRR1YSFVVkysnt+06N54NAA=
+=FuVL
 -----END PGP SIGNATURE-----
