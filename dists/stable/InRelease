@@ -5,17 +5,17 @@ Origin: Stats Magic
 Label: Stats Magic
 Suite: stable
 Codename: stable
-Date: Tue, 08 Dec 2026 09:10:23 GMT
+Date: Wed, 09 Dec 2026 00:20:33 GMT
 Architectures: amd64
 Components: main
 Description: Stats Magic Host and SM2
 SHA256:
- 6d23f120ea40b88a6183122e3019507da228625d288d17d41381b729f95bef35 2330 main/binary-amd64/Packages
- 65c8b6cb13395389d43ad8743315d16043fdd205029ddee307d55694183ac430 675 main/binary-amd64/Packages.gz
+ f2cda530985449f135a27d54f1cf59642f895c3a62c0a8ca3988102b313891be 2330 main/binary-amd64/Packages
+ 3357496ca1c00b7c0473fa97220f18910de79213d26d3ed66bbc676d5863c50d 672 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQze3Ykf6bkRAgo82/XSKchwRZ1igUCaxfJfwAKCRDXSKchwRZ1
-ijzFAP0QB4uLo2nWNOyPuuYXXzyRv69J1bRvgH3VRIZWAqbawgD/cIQBdVn5EgYN
-7c0PDI7gb5t5j9tHwXWLrzNEHgn1owE=
-=k1MR
+iHUEARYKAB0WIQQze3Ykf6bkRAgo82/XSKchwRZ1igUCaxie0QAKCRDXSKchwRZ1
+ig+QAQC4ofNMWH/T5XEhAKU/zfBldLeTGTB3z6aROchWuI+FOAEAzi/72HHQQOyI
+0F41Db8CPJFrrttBrV7b6kZQSgH34w0=
+=WRjx
 -----END PGP SIGNATURE-----
