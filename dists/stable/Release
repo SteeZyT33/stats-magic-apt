@@ -2,10 +2,10 @@ Origin: Stats Magic
 Label: Stats Magic
 Suite: stable
 Codename: stable
-Date: Mon, 21 Dec 2026 23:30:22 GMT
+Date: Tue, 22 Dec 2026 00:30:26 GMT
 Architectures: amd64
 Components: main
 Description: Stats Magic Host and SM2
 SHA256:
- e67ecf8230ea3211366bae869d9b26d938017fe8bede3fd283611009fa9deda7 2405 main/binary-amd64/Packages
- d8a98244eb81c8052e0030d8e2da9e2d5af1e0efcb92419a1f2e595378a2906e 682 main/binary-amd64/Packages.gz
+ 8b40413bfb1213e0dfe21a6e388cb835b69c63996de7b14ff9eb680285e06671 2405 main/binary-amd64/Packages
+ 0f1fa4093c8175b0c014584cae2b6d7ea553ef680b471b62df074e3d24863ae5 681 main/binary-amd64/Packages.gz
